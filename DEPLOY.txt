@@ -1,0 +1,21 @@
+# ---- Browser (safe to expose). Prefix MUST be VITE_ ----
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+
+# ---- Server only (Vercel env vars; NEVER prefix these with VITE_) ----
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
+STRIPE_PRICE_PLUS=
+STRIPE_PRICE_UNLIMITED=
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+PUBLIC_URL=
+
+# --- Send plays by text / email (optional) ---
+# Email delivery via Resend (resend.com). FROM must be a verified domain/sender.
+RESEND_API_KEY=
+RESEND_FROM=Playbook U <plays@yourdomain.com>
+# SMS delivery via Twilio (twilio.com). FROM is your Twilio number in +E.164 form.
+TWILIO_ACCOUNT_SID=
+TWILIO_AUTH_TOKEN=
+TWILIO_FROM=+15551234567
